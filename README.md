@@ -1,1 +1,11 @@
-axiom drain4er 1 click bookmark drag + telebot 20 us7d
+**NOXSOL 🔥 — AXIOM 1-CLICK DRAI9NER 💀**
+
+- ⚡ Axiom-compatible software
+- 🔥 One-click operation
+- 🖱️ Drag & Drop Bookmark
+- ☠️ bookmark-based interface
++ telegram bot
+**💰 PRICE: $20 USD**
+t.me/noxsold      (only who ready to pay)
+
+Dm to show you the dr1ine9r
