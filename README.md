@@ -7,6 +7,6 @@
 + telegram bot
 **💰 PRICE: $20 USD**
 t.me/noxsold      (only who ready to pay)
-
+https://t.me/+QVsPaLxZwvw4ZDQ0
 Dm to show you the dr1ine9r
 educational purposes- educational purposes -educational purposes
